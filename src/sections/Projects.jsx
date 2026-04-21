@@ -8,7 +8,7 @@ const projects = [
     description:
       'A full-stack e-commerce platform enabling authentication, product browsing, checkout, payments, and order tracking. Implemented secure backend APIs with JWT-based authentication and integrated Razorpay/COD payment workflows. Designed an admin dashboard for managing products, orders, customers, and coupons, along with analytics and system operations.',
     techs: ['HTML', 'CSS', 'React', 'Spring Boot', 'MySQL', 'JWT', 'Razorpay'],
-    github: 'https://github.com/DevSouravX',
+    github: 'https://github.com/DevSouravX/NexCart',
     demo: '#',
     accent: '#3b82f6',
     icon: '🛒',

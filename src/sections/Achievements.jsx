@@ -46,9 +46,9 @@ const codingProfiles = [
   },
 ];
 
-export function Testimonials() {
+export function Achievements() {
   return (
-    <section id="testimonials" style={{ padding: '100px 24px', position: 'relative', overflow: 'hidden' }}>
+    <section id="achievements" style={{ padding: '100px 24px', position: 'relative', overflow: 'hidden' }}>
       <div style={{
         position: 'absolute', top: '20%', right: '-10%',
         width: '400px', height: '400px',

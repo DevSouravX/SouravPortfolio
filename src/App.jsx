@@ -7,7 +7,7 @@ import { Education }  from './sections/Education';
 import { Skills }     from './sections/Skills';
 import { Projects }   from './sections/Projects';
 import { Experience } from './sections/Experience';
-import { Testimonials } from './sections/Testimonials';
+import { Achievements } from './sections/Achievements';
 import { Resume }     from './sections/Resume';
 import { Contact }    from './sections/Contact';
 
@@ -22,7 +22,7 @@ export default function App() {
         <Skills />
         <Projects />
         <Experience />
-        <Testimonials />
+        <Achievements />
         <Resume />
         <Contact />
       </main>
